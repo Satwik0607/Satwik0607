@@ -10,6 +10,3 @@
 -  Working with databases and backend services
 -  Building applications with Kotlin / Android
 -  Constantly learning by building and experimenting
-
-
---
