@@ -6,10 +6,10 @@ Full-stack developer in Bengaluru building production web applications with **Ne
 
 #### Selected Work
 
-* **[Cross-Border Invoice Tracker](https://github.com/Satwik0607/cross-border-invoice-tracker)** · [Live Demo](<YOUR_INVOICE_TRACKER_URL>)
+* **[Cross-Border Invoice Tracker](https://github.com/Satwik0607/cross-border-invoice-tracker)** · [Live Demo](https://cross-border-invoice.ovelab.in)
   Multi-tenant invoicing app built with Next.js 16, Supabase Auth/RLS, and Zod. Features integer minor-unit money math (unit-tested), immutable Frankfurter FX rate snapshots, login-free client links via a `SECURITY DEFINER` Postgres RPC, and print-first A4 PDF export.
 
-* **[Timezone Scheduler](https://github.com/Satwik0607/timezone-scheduler)** · [Live Demo](<YOUR_TIMEZONE_SCHEDULER_URL>)
+* **[Timezone Scheduler](https://github.com/Satwik0607/timezone-scheduler)** · [Live Demo](https://timezone-scheduler.ovelab.in)
   Collaborative scheduling tool to find overlapping meeting windows across global timezones without manual offset math.
 
 * **Open Source** — Contributed documentation and wizard navigation updates to [pacocartones/free-llm-api-hub](https://github.com/pacocartones/free-llm-api-hub).
