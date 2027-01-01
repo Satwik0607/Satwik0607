@@ -26,4 +26,4 @@ Full-stack developer in Bengaluru building production web applications with **Ne
 
 #### Contact
 
-[Portfolio](https://satwik.ovelab.in/) · [LinkedIn](https://www.linkedin.com/in/satwik-kattimani-145603427) · [X](https://x.com/SatwikKattimani) · [satwikkattimani@gmail.com](mailto:satwikkattimani@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/satwik-kattimani-145603427) · [X](https://x.com/SatwikKattimani) · [satwikkattimani@gmail.com](mailto:satwikkattimani@gmail.com)
